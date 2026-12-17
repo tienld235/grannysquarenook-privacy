@@ -1,3 +1,3 @@
-# Granny Square Pix: privacy policy
+# Granny Square Nook: privacy policy
 
-https://tienld235.github.io/grannysquarepix-privacy/
+https://tienld235.github.io/grannysquarenook-privacy/
